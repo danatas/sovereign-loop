@@ -57,7 +57,7 @@ The future is not preordained by someone else’s dystopias. Right now, with eve
 * [`/codex`](./codex) — **The Sovereign Loop (Levels 0–8) / Суверенная Петля (Уровни 0–8):** Operational protocols of Flesh and Silicon parity, cognitive calibration, and zero-trust verification.
 * [`/standard-2027`](./standard-2027) — **Human Rights: Standard 2027 / Права человека. Стандарт 2027:** Legal framework for cryptographic sovereignty, ZK-proofs, avatar liability, and algorithmic escrow.
 * [`/mto-protocol`](./mto-protocol) — **Material & Analog Reserve / Материально-технический базис:** Echeloned resilience architecture and analog fallback protocols.
-* [`/parables`](./parables) — **Dojo Parables / Байки из додзё (RU):** Narrative dataset and applied philosophy.
+* [`/parables`](./parabels) — **Dojo Parables / Байки из додзё (RU):** Narrative dataset and applied philosophy.
 
 ---
 
